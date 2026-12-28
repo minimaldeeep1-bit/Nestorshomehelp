@@ -40,7 +40,7 @@ CAT_LINK = {
     "home-bar": ("../home-bar-installation.html", "Home bar & kegerator installation"),
 }
 DEFAULT_LINK = ("/#comprehensive-services", "See all handyman services")
-STATIC_PAGES = ["", "airdrie-handyman.html", "chestermere-handyman.html", "cochrane-handyman.html", "okotoks-handyman.html", "home-bar-installation.html", "tv-mounting-calgary.html", "drywall-repair-calgary.html", "furniture-assembly-calgary.html", "faucet-toilet-installation-calgary.html", "light-fixture-outlet-replacement-calgary.html", "articles.html"]
+STATIC_PAGES = ["", "airdrie-handyman.html", "chestermere-handyman.html", "cochrane-handyman.html", "okotoks-handyman.html", "home-bar-installation.html", "tv-mounting-calgary.html", "drywall-repair-calgary.html", "furniture-assembly-calgary.html", "faucet-toilet-installation-calgary.html", "light-fixture-outlet-replacement-calgary.html"]
 REQUIRED = ["title", "description", "date", "category", "image"]
 
 
@@ -350,8 +350,9 @@ def build_redirects(posts):
                 old, new = line.split()
                 if new in slugs:
                     lines += [f"/ post={old} /blog/{new}.html 301!", f"/index.html post={old} /blog/{new}.html 301!"]
-    lines += ["/ post=:post /blog/:post.html 301!", "/index.html post=:post /blog/:post.html 301!",
-              "/.claude/* /404.html 404!"]
+    # No catch-all for /?post=: the Soro embed is back on the homepage (owner's request, 2026-12-28)
+    # and serves its own posts there as /?post=slug. Only merged duplicates redirect.
+    lines += ["/.claude/* /404.html 404!"]
     (ROOT / "_redirects").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
