@@ -40,7 +40,7 @@ CAT_LINK = {
     "home-bar": ("../home-bar-installation.html", "Home bar & kegerator installation"),
 }
 DEFAULT_LINK = ("/#comprehensive-services", "See all handyman services")
-STATIC_PAGES = ["", "airdrie-handyman.html", "chestermere-handyman.html", "cochrane-handyman.html", "okotoks-handyman.html", "home-bar-installation.html", "tv-mounting-calgary.html", "drywall-repair-calgary.html", "furniture-assembly-calgary.html", "faucet-toilet-installation-calgary.html", "light-fixture-outlet-replacement-calgary.html"]
+STATIC_PAGES = ["", "airdrie-handyman.html", "chestermere-handyman.html", "cochrane-handyman.html", "okotoks-handyman.html", "home-bar-installation.html", "tv-mounting-calgary.html", "drywall-repair-calgary.html", "furniture-assembly-calgary.html", "faucet-toilet-installation-calgary.html", "light-fixture-outlet-replacement-calgary.html", "articles.html"]
 REQUIRED = ["title", "description", "date", "category", "image"]
 
 
