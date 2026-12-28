@@ -55,6 +55,4 @@
 /index.html post=tv-wall-mounting-calgary-homeowners-trust /blog/tv-wall-mounting-service-calgary.html 301!
 / post=yard-cleanup-services-calgary /blog/yard-cleanup-service-calgary.html 301!
 /index.html post=yard-cleanup-services-calgary /blog/yard-cleanup-service-calgary.html 301!
-/ post=:post /blog/:post.html 301!
-/index.html post=:post /blog/:post.html 301!
 /.claude/* /404.html 404!
